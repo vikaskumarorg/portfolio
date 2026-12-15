@@ -143,7 +143,7 @@ function App() {
 
         <section className="intro-strip">
           <div className="section-wrap strip-inner">
-            <p>11<span>+</span><small>years building for the web</small></p>
+            <p>14<span>+</span><small>years building for the web</small></p>
             <p>2<span></span><small>featured enterprise projects</small></p>
             <p>UI<span></span><small>architecture & performance</small></p>
             <p>∞<span></span><small>curiosity to keep learning</small></p>
@@ -158,11 +158,11 @@ function App() {
             </div>
             <div className="about-copy">
               <p className="lead">I&apos;m a frontend engineer who enjoys bringing clarity to complexity.</p>
-              <p>Over the last 11 years, I&apos;ve worked on enterprise SaaS products and data-rich applications, building reusable interfaces and reliable frontend foundations. My work spans CRM, events, revenue, and communication modules.</p>
+              <p>Over the last 14 years, I&apos;ve worked on enterprise SaaS products and data-rich applications, building reusable interfaces and reliable frontend foundations. My work spans CRM, events, revenue, and communication modules.</p>
               <p>I care about maintainable architecture, accessible experiences, performance, and close collaboration across product and engineering teams.</p>
               <div className="social-links">
                 <a href="https://linkedin.com/in/vikaskumar011" target="_blank" rel="noreferrer"><Linkedin size={16} /> LinkedIn <ArrowUpRight size={13} /></a>
-                <a href="https://github.com/vikaskumarorg" target="_blank" rel="noreferrer"><Github size={16} /> GitHub <ArrowUpRight size={13} /></a>
+                <a href="https://vikaskumarorg.github.io/portfolio/" target="_blank" rel="noreferrer"><Github size={16} /> GitHub <ArrowUpRight size={13} /></a>
               </div>
             </div>
           </div>

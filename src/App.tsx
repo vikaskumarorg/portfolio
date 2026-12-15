@@ -1,7 +1,7 @@
 import { useState } from "react";
 import {
-  ArrowDown, ArrowDownRight, ArrowRight, ArrowUpRight, BriefcaseBusiness,
-  Code2, Github, Linkedin, Mail, MapPin, Menu, X, Layers3, Sparkles,
+  ArrowDown, ArrowDownRight, ArrowUpRight, BriefcaseBusiness,
+  Code2, Github, Linkedin, Mail, MapPin, Menu, X, Sparkles,
   GraduationCap, Award, ExternalLink, Phone
 } from "lucide-react";
 
@@ -108,7 +108,7 @@ function App() {
             <p className="hero-intro">I&apos;m <strong>Vikas Kumar</strong>, a Frontend Lead Angular/React Developer with 14 years of experience turning complex business needs into scalable, high-performance web applications.</p>
             <div className="hero-actions">
               <a className="button button-dark" href="#projects">Explore my work <ArrowDownRight size={17} /></a>
-              <a className="text-link" href="/Vikas-Kumar-Resume.docx" download="Vikas-Kumar-Resume.docx">Download resume <ArrowDown size={15} /></a>
+              <a className="text-link"  href={`${import.meta.env.BASE_URL}Vikas-Kumar-Resume.docx`} download="Vikas-Kumar-Resume.docx">Download resume <ArrowDown size={15} /></a>
             </div>
             <a className="hero-contact-link" href="mailto:vikashmarch1.kumar@gmail.com">or get in touch <ArrowUpRight size={13} /></a>
             <div className="hero-meta">
@@ -200,7 +200,7 @@ function App() {
                   <article className={`project-card ${project.accent}`} key={project.number}>
                     <div className="project-visual">
                       <div className="project-window">
-                        <div className="window-bar"><span /><span /><span /><small>{project.name.toLowerCase().replaceAll(" ", "-")}.app</small></div>
+                        <div className="window-bar"><span /><span /><span /><small>{project.name.toLowerCase().replace(/ /g, "-")}.app</small></div>
                         <div className="mock-dashboard">
                           <div className="mock-sidebar"><b>●</b><i /><i /><i /><i /></div>
                           <div className="mock-content">
